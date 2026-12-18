@@ -50,7 +50,6 @@ I am especially interested in systems where AI helps people reason, automate tas
 
 <!-- AUTO:ACTIVITY:START -->
 - Nov 30, 2026: pushed 1 commit to [GaroxXiz/WebPorto](https://github.com/GaroxXiz/WebPorto).
-- Nov 16, 2026: pushed 1 commit to [abdul-yudi/ta_global](https://github.com/abdul-yudi/ta_global).
 <!-- AUTO:ACTIVITY:END -->
 
 ---
